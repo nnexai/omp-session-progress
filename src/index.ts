@@ -3,7 +3,7 @@
 // remaining active time from live session events in < 0.1 ms, with zero API
 // cost and nothing ever leaving the machine.
 
-import { truncateToWidth } from "@oh-my-pi/pi-tui";
+import { truncate as truncateToWidth } from "@oh-my-pi/pi-tui/text/width";
 import type { BranchEntry, ObservedEvent } from "./facts";
 import { Observer, type Report } from "./observer";
 import { type Tone, type WidgetStyle, widgetLines } from "./widget";

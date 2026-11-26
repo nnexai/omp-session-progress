@@ -29,7 +29,7 @@ It is off by default, and an opt-in lasts for the current session only.
 
 ## Install and use
 
-Requires OMP 19.1.x (tested with `omp/19.1.1`). Clone the repo and symlink the entry point into OMP's
+Requires OMP 19.2.x (tested with `omp/19.2.1`). Clone the repo and symlink the entry point into OMP's
 extension directory so every new `omp` session loads it:
 
 ```sh
